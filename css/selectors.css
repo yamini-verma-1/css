@@ -1,0 +1,96 @@
+/* class selector on image of photographs */
+
+.photographs{
+    display: flex;
+    gap:20px;
+    background-color: aliceblue;
+    padding:20px;
+}
+
+/* cominator decendent or child here work as same  */
+
+.photographs > .picture{
+    width:25%;
+    height: 200px;
+}
+
+/*sibling selectors*/
+
+.fact-cards{
+    display: flex;
+    gap:20px;
+    background-color: aliceblue;
+    padding:20px;
+}
+
+/* applying group selectors on facts  */
+
+.facts-card-1, .facts-card-2{
+    min-height:200px ;
+    background-color: rgb(243, 224, 240);
+    padding:5px 10px;
+    border-radius: 10px;
+    width:25%;
+}
+
+
+/* siblings selectors : target fact-card-1 */
+
+.facts-card-2 > h2 + p{
+    color:green;
+}
+
+/* subsequent siblings on card 2*/
+
+.facts-card-1 > h2 ~ p{
+    color: blue;
+}
+
+/* pseudo element selement  */
+.paragraph ::first-letter{
+    font-size: 32px;
+    font-weight:900;
+    color:red;
+}
+
+/* ancedence combinator  */
+.paragraph p{
+    letter-spacing: 1px;
+    text-align: justify;
+    text-indent: 20px;
+    line-height: 20px;
+}
+
+
+.footer {
+    display: flex;
+
+    gap: 20px;
+}
+.footer a{
+    text-decoration: none;
+    color:black;
+}
+
+/* psuedo selectors  */
+a:link{
+    color:blue;
+}
+
+a:visited{
+    color: orangered;
+}
+
+a:active{
+    color:green;
+}
+
+
+/* attribute selectors  */
+input[type="text"]::placeholder{
+    text-align: center;
+}
+
+input[type="number"]{
+    color:green;
+}
