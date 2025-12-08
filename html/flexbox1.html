@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .nav-bar {
+            height: 60px;
+            display: flex;
+            gap: 20px;
+            background-color: aliceblue;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 3rem;
+            width: 80%;
+            margin: auto;
+        }
+
+
+        .nav-link ul {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-link ul li {
+            list-style-type: none;
+        }
+
+        .nav-link ul li a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .container {
+            width: 80%;
+            /* background-color: gray; */
+            height: 400px;
+            margin: 20px auto;
+            display: flex;
+            gap: 20px;
+        }
+
+        .lotus-image {
+            height: 100%;
+            width: 40%;
+            /* background-color: yellow; */
+        }
+
+        .lotus-image img {
+            width: 100%;
+            height: 100%;
+        }
+
+        .lotus-description {
+            height: 100%;
+            width: 60%;
+            /* background-color: rgb(94, 255, 0); */
+
+            padding: 1rem 2rem;
+            text-align: justify;
+        }
+
+        .lotus-description h1 {
+            font-size: 38px;
+
+        }
+
+        .lotus-description h1 span {
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .lotus-description p {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 40px;
+            letter-spacing: 1px;
+            font-size: 18px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+
+        .scientist {
+           display: flex;
+           flex-direction: row;
+           flex-wrap: wrap;
+           width:80%;
+           margin:auto;
+           gap:20px;
+        }
+
+      
+
+        .image-wrapper {
+            background-color: green;
+            width:23.5%;
+            height: 300px;
+        }
+
+        .image-wrapper img{
+            width:100%;
+            height:100%;
+        }
+
+        @media only screen and (max-width: 1250px) {
+            .nav-bar {
+                width: 100%;
+            }
+
+            .container {
+                width: 95%;
+            }
+
+            .image-wrapper{
+                width: 21%;
+            }
+        }
+
+
+
+
+        @media only screen and (max-width:850px) {
+            .container {
+                flex-direction: column;
+                height: auto;
+            }
+
+            .lotus-description,
+            .lotus-image {
+                width: 90%;
+                /* height: 400px; */
+                margin: auto;
+            }
+
+            .lotus-description {
+                height: fit-content;
+                padding: 0;
+            }
+
+            .lotus-image {
+                height: 400px;
+            }
+        }
+
+        @media only screen and (max-width:450px){
+            .image-wrapper{
+                width:100%;
+            }
+
+            .scientist{
+                width:90%;
+                margin:auto;
+            }
+
+            .nav-bar{
+                overflow: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="nav-bar">
+        <div class="brand">Yoga</div>
+        <div class="nav-link">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Contact</a></li>
+                <li><a href="">Service</a></li>
+                <li><a href="">Blogs</a></li>
+            </ul>
+        </div>
+
+    </nav>
+
+    <div class="container">
+        <div class="lotus-image">
+            <img src="../images/lotus.jpg" alt="">
+        </div>
+        <div class="lotus-description">
+            <h1> <span>Lotus</span>: Beauty Born from Depths</h1>
+            <p><span>The lotus rises from the mud like a quiet miracle, unfolding its petals with the calm confidence of
+                    something that knows exactly who it is 🌸. </span> <span> It greets the morning light without a
+                    trace of the darkness
+                    it grew through, a reminder that beauty doesn’t need perfect beginnings—just steady reaching.</span>
+                <span>Its leaves
+                    rest on the water like little green rafts, while its bloom stands tall, almost as if whispering,
+                    “rise
+                    anyway. </span> <span>” There’s a gentle dignity in how it lives: rooted in the murky unknown,
+                    glowing at the surface,
+                    offering the world a soft, fragrant lesson in resilience.</span></p>
+        </div>
+    </div>
+
+    <div class="scientist">
+        <div class="image-wrapper">
+            <img src="../images/p01.jpg" alt="">
+        </div>
+        <div class="image-wrapper">
+            <img src="../images/p02.jpg" alt="">
+        </div>
+        <div class="image-wrapper">
+            <img src="../images/p03.jpg" alt="">
+        </div>
+        <div class="image-wrapper">
+            <img src="../images/p04.jpg" alt="">
+        </div>
+        <div class="image-wrapper">
+            <img src="../images/p05.jpg" alt="">
+        </div>
+        <div class="image-wrapper">
+            <img src="../images/p06.jpg" alt="">
+        </div>
+        <div class="image-wrapper">
+            <img src="../images/p07.jpg" alt="">
+        </div>
+        <div class="image-wrapper">
+            <img src="../images/p08.jpg" alt="">
+        </div>
+        <div class="image-wrapper">
+            <img src="../images/p09.jpg" alt="">
+        </div>
+        <div class="image-wrapper">
+            <img src="../images/p10.jpg" alt="">
+        </div>
+
+
+
+    </div>
+</body>
+
+</html>

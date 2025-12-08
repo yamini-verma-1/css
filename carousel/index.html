@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>carousel</title>
+    <style>
+        .carousel{
+            height: 400px;
+            width:600px;
+            /* background-color: aqua; */
+
+           margin:50px auto;
+        }
+
+        .carousel img{
+            height:100%;
+            border:1px solid green;
+            width:100%;
+            background-color: green;
+            
+        }
+
+        .buttons{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap:20px;
+        }
+
+        .buttons button{
+            padding:5px 20px;
+            cursor: pointer;
+            border-radius: 10px;
+            border:1px solid gray;
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="carousel">
+        <img src="" alt="images" id="img">
+        <div class="buttons">
+            <button id="pre" onclick="changePre()" >prev</button>
+            <button id="next" onclick="changeNext()">next</button>
+        </div>
+    </div>
+
+    <!-- <script src="./script.js"></script> -->
+     <script src="./script1.js"></script>
+
+</body>
+</html>
+
